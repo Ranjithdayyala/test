@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DISASTER ALERT SYSTEM</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">DISASTER<span class="logo-alert"> ALERT </span>SYSTEM</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+           
+            <li><a href="#alerts">Alerts</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#weather">Weather</a></li>
+            <li><a href="#resources">Resources</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+   
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to DAS</h1>
+            <p>To Get real-time alerts and disaster management resources</p>
+            <a href="#" class="btn">SUBSCRIBE</a>
+        </div>
+    </section>
+    
+    
+    
+    <section id="alerts" class="alerts">
+        <h2>Latest Alerts</h2>
+        <div class="alert-container">
+            <div class="alert-card">
+                <img src="https://media.istockphoto.com/id/1554639308/vector/flood-warning-sign.jpg?s=612x612&w=0&k=20&c=vyKd-5cButAEn_Ff_1yWEqo1K__vZPwwO4wYT-Smzfk=">
+
+                <h3>Flood Warning</h3>
+                <p>Heavy rains expected in coastal areas. Stay updated.</p>
+            </div>
+            <div class="alert-card">
+                <img src="https://media.gettyimages.com/id/626681804/vector/earthquake-sign.jpg?s=612x612&w=gi&k=20&c=x5sbKDuOxyMrZ0bkP-6zd-UOBHp8KuVUC_d0QvmoZVE=" alt="Earthquake Advisory">
+                <h3>Earthquake Advisory</h3>
+                <p>Recent tremors detected. Follow safety measures.</p>
+            </div>
+            <div class="alert-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWlAyAPeTWrL81YYhiHv76nBuKymHo-B40KA&s" alt="Cyclone Alert">
+                <h3>Cyclone Alert</h3>
+                <p>High wind speeds detected. Take necessary precautions.</p>
+            </div>
+            <!-- <div class="alert-card">
+                <img src="https://media.istockphoto.com/id/1268304733/vector/vector-high-temperature-warning-triangle-sign-extreme-hot-thermometer-temperature-conditions.jpg?s=612x612&w=0&k=20&c=lOAlbzXA53IvndtNLPHZ91kiE-tjGNGI5lb8-M4Sm2E=" alt="Heatwave Warning">
+                <h3>Heatwave Warning</h3>
+                <p>Extreme temperatures expected. Stay hydrated.</p>
+            </div> -->
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <!-- <img src="https://www.shutterstock.com/image-vector/humanitarian-aid-social-worker-distributing-600nw-2162264963.jpg" alt="Disaster Management" class="section-img"> -->
+        <p class="p-head">Disaster alert system provides real-time alerts and information on natural disasters to help keep communities safe.
+National Disaster Management (NDM) under chairmanship of Hon'ble Prime Minister of India has envisioned a CAP based Integrated Alert System on Pan India basis. The project involves near real-time dissemination of early warning through multiple means of technology using geo-intelligence.
+        </p>
+    </section>
+    
+  <!-- Main Navigation -->
+  
+
+<!-- Weather & Maps Section -->
+<section id="weather" class="content-container">
+    <!-- Weather Section -->
+    <div class="weather-box">
+        <h2 style="color: black;">Live Weather</h2>
+        <div class="weather-content">
+            <img src="https://cdn-icons-png.flaticon.com/512/10127/10127236.png" alt="Weather Icon" id="weather-icon">
+            <h3 id="weather-condition">Sunny</h3>
+            <p>Temperature: <span id="temp">--°C</span></p>
+            <p>Wind Speed: <span id="wind">-- km/h</span></p>
+            <p>Humidity: <span id="humidity">--%</span></p>
+        </div>
+    </div>
+
+    <!-- India Live Maps Section -->
+    <div class="map-box">
+        
+        <div class="map-content">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4885851.289491637!2d76.13902456346272!3d20.593684950741575!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a52f54555555555%3A0x6f64aa03e545aa55!2sIndia!5e0!3m2!1sen!2sin!4v1615052557846!5m2!1sen!2sin" 
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</section>
+
+<script src="script.js"></script>
+    
+    <!-- Resources Section -->
+    <section id="resources" class="resources">
+        <h2>Resources</h2>
+       
+        <p style="color: pink;">Find safety guidelines, emergency contacts, and preparedness tips here.</p>
+        
+            <h2>Disaster Preparedness Resources</h2>
+        
+            <h3 style="color: red;">🔹 English</h3>
+            <div class="video-grid">
+                <iframe src="https://www.youtube.com/embed/BaWnRznp1AU" allowfullscreen></iframe>
+                <iframe src="https://www.youtube.com/embed/ZZeJq6-xMAM" allowfullscreen></iframe>
+            </div>
+        
+            <h3 style="color: red;">🔹 Hindi</h3>
+            <div class="video-grid">
+                <iframe src="https://www.youtube.com/embed/lLS-SFgTD80" allowfullscreen></iframe>
+                <iframe src="https://www.youtube.com/embed/KDs4fly_aRk" allowfullscreen></iframe>
+            </div>
+        
+            <h3 style="color: red;">🔹 Telugu</h3>
+            <div class="video-grid">
+                <iframe src="https://www.youtube.com/embed/2XyIdTIu750" allowfullscreen></iframe>
+                <iframe src="https://www.youtube.com/embed/0MMZwLZo5Bc" allowfullscreen></iframe>
+            </div>
+        
+            <h3 style="color: red;">🔹 Tamil</h3>
+            <div class="video-grid">
+                <iframe src="https://www.youtube.com/embed/C_0dd7ElSuE" allowfullscreen></iframe>
+                <iframe src="https://www.youtube.com/embed/bZoCaPT-72M" allowfullscreen></iframe>
+            </div>
+        
+            <h3 style="color: red;">🔹 Bengali</h3>
+            <div class="video-grid">
+                <iframe src="https://www.youtube.com/embed/FxIhtMMLLBk" allowfullscreen></iframe>
+                <iframe src="https://www.youtube.com/embed/QB4sgqtOYC8" allowfullscreen></iframe>
+            </div>
+        
+        
+    </section>
+    
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        
+        <form action="register.php" method="post">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+        
+    </section>
+    
+    
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 DISASTER ALERT SYSTEM. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
